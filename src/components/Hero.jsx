@@ -31,7 +31,9 @@ export default function Hero() {
   }, [text, i])
 
   return (
-    <section className="py-12">
+    
+    <section  id="hero"
+  className="pt-20 md:pt-24">
       <div className="grid md:grid-cols-2 gap-8 items-center">
         {/* Left Column */}
         <div>

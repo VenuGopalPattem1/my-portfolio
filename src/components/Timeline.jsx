@@ -31,13 +31,13 @@ export default function Timeline() {
       title: "MPC (10+2)",
       place: "Nethaji Jr College",
       duration: "June 2019 – May 2021",
-      grade: "8.88 / 10",
+      grade: "884 / 1000",
     },
     {
       title: "10th Standard",
       place: "GBKR ZP High School",
       duration: "June 2018 – April 2019",
-      grade: "884 / 1000",
+      grade: "9.0 / 10",
     },
   ];
 
